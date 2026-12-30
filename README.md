@@ -67,7 +67,7 @@ async function main() {
 
     const dstTokenDecimals = 18
     console.log('Auction start amount', formatUnits(quote.presets[quote.recommendedPreset].auctionStartAmount, dstTokenDecimals))
-    console.log('Auction end amount', formatUnits(quote.presets[quote.recommendedPreset].auctionEndAmount), dstTokenDecimals)
+    console.log('Auction end amount', formatUnits(quote.presets[quote.recommendedPreset].auctionEndAmount, dstTokenDecimals))
 
     const preparedOrder = await sdk.createOrder(params)
 
@@ -154,7 +154,7 @@ async function main() {
 
     const dstTokenDecimals = 6
     console.log('Auction start amount', formatUnits(quote.presets[quote.recommendedPreset].auctionStartAmount, dstTokenDecimals))
-    console.log('Auction end amount', formatUnits(quote.presets[quote.recommendedPreset].auctionEndAmount), dstTokenDecimals)
+    console.log('Auction end amount', formatUnits(quote.presets[quote.recommendedPreset].auctionEndAmount, dstTokenDecimals))
 
     const preparedOrder = await sdk.createOrder(params)
 
